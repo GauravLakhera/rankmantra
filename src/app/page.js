@@ -1,6 +1,7 @@
 import AboutUsSection from "@/components/home/AboutUsSection";
 import ExperienceSection from "@/components/home/ExperienceSection";
 import HeroSection from "@/components/home/HeroSection";
+import PortfolioSection from "@/components/home/PortfolioSection";
 import ServicesSection from "@/components/home/ServicesSection";
 import NavBar from "@/components/layout/NavBar";
 import Image from "next/image";
@@ -22,6 +23,7 @@ export default function Home() {
       <ExperienceSection />
       <AboutUsSection />
       <ServicesSection />
+      <PortfolioSection/>
     </div>
   );
 }
